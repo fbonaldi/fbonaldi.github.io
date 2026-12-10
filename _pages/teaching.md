@@ -15,10 +15,12 @@ At the **University of Perpignan**:
 * Instructor of the following classes:
   * _Equations différentielles_ (L2) - 45 hours<br>
   Lectures and tutorials for second-year undergraduate students in Mathematics, 2026-2027.
-  * _Algèbre linéaire_ (L1) - 24 hours<br>
+  * _Algèbre linéaire_ (L1) - 9 hours<br>
    Tutorials for first-year undergraduate students in Mathematics, 2026-2027.
   * _Bases du raisonnement_ (L1) - 24 hours<br>
     Tutorials for first-year undergraduate students in Mathematics, 2026-2027.
+  * _Topologie_ (L3) - 8 hours (Hilbert space analysis)<br>
+    Lectures and tutorials for third-year undergraduate students in Mathematics, 2026-2027.
   * _Topologie des espaces normés_ (L2) - 18 hours<br>
     Lectures for second-year undergraduate students in Mathematics, 2026-2027.
   * _Analyse et Calcul Numérique_ (L3) – 62 hours<br>
