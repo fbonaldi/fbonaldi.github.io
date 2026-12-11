@@ -83,7 +83,7 @@ benchmark study**.<br>
     with mechanical deformation in fractured porous media**.<br>
     *Comput. Math. with Appl.* 98, 2021 ([link](https://www.sciencedirect.com/science/article/pii/S0898122121002558)).
     
-1.  P.F. Antonietti, F. Bonaldi, and I. Mazzieri.<br>
+1.  P. F. Antonietti, F. Bonaldi, and I. Mazzieri.<br>
     **Simulation of 3D elasto-acoustic wave propagation based on
     a Discontinuous Galerkin Spectral Element method**.<br>
     *Internat. J. Numer. Methods Engrg.* 121, 2020 ([link](https://doi.org/10.1002/nme.6305)).
